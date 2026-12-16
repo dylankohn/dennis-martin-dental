@@ -7,4 +7,6 @@ npm install
 npm run dev
 ```
 
+GitHub Pages: push to `main` runs `.github/workflows/pages.yml`, which builds a static export with base path `/dennis-martin-dental` and deploys to https://dylankohn.github.io/dennis-martin-dental/. In the repo **Settings → Pages**, set Source to **GitHub Actions**.
+
 There is no online booking. Book an Appointment opens the existing how-to-make-an-appointment page, with click-to-call numbers.
