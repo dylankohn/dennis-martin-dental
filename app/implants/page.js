@@ -1,4 +1,5 @@
 import PageHero from "../../components/PageHero";
+import { assetPath } from "../../lib/assetPath";
 
 export const metadata = { title: "Implants" };
 
@@ -31,7 +32,7 @@ export default function ImplantsPage() {
             <div>
               <figure className="implant-fig">
                 <img
-                  src="/images/implant.jpg"
+                  src={assetPath("/images/implant.jpg")}
                   width="372"
                   height="402"
                   alt="Model of a dental implant supporting crowns"

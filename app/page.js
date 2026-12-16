@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Special from "../components/Special";
+import { assetPath } from "../lib/assetPath";
 
 export default function HomePage() {
   return (
@@ -54,7 +55,7 @@ export default function HomePage() {
         <div className="wrap welcome-grid">
           <figure className="staff-figure">
             <img
-              src="/images/staff.jpg"
+              src={assetPath("/images/staff.jpg")}
               width="822"
               height="320"
               alt="Dental Office Staff"

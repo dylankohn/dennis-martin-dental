@@ -1,4 +1,5 @@
 import PageHero from "../../components/PageHero";
+import { assetPath } from "../../lib/assetPath";
 
 export const metadata = { title: "About Dr Dennis Martin" };
 
@@ -11,7 +12,7 @@ export default function DoctorPage() {
           <div className="doctor-layout">
             <img
               className="portrait"
-              src="/images/doctor.jpg"
+              src={assetPath("/images/doctor.jpg")}
               width="280"
               height="378"
               alt="Dr. Dennis Martin"
@@ -53,7 +54,7 @@ export default function DoctorPage() {
           </div>
           <img
             className="life-strip"
-            src="/images/life.jpg"
+            src={assetPath("/images/life.jpg")}
             width="1372"
             height="218"
             alt="Kinzie, a holiday display, and Dr. Martin at running events"

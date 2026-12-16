@@ -2,6 +2,7 @@ import "./globals.css";
 import { Cormorant_Garamond, Source_Sans_3 } from "next/font/google";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import { assetPath } from "../lib/assetPath";
 
 const serif = Cormorant_Garamond({
   subsets: ["latin"],
@@ -36,8 +37,17 @@ export const viewport = {
 };
 
 export default function RootLayout({ children }) {
+  const imageVars = {
+    "--hero-image": `url(${assetPath("/images/hero.jpg")})`,
+    "--page-photo": `url(${assetPath("/images/bright.jpg")})`,
+  };
+
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`}>
+    <html
+      lang="en"
+      className={`${serif.variable} ${sans.variable}`}
+      style={imageVars}
+    >
       <body>
         <a className="skip" href="#content">
           Skip to content

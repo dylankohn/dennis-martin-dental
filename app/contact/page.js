@@ -1,5 +1,6 @@
 import PageHero from "../../components/PageHero";
 import Phone from "../../components/Phone";
+import { assetPath } from "../../lib/assetPath";
 
 export const metadata = { title: "Contact" };
 
@@ -14,7 +15,7 @@ export default function ContactPage() {
           <div className="office-grid" id="offices">
             <article className="office-card">
               <img
-                src="/images/lincoln.jpg"
+                src={assetPath("/images/lincoln.jpg")}
                 width="458"
                 height="336"
                 alt="Dennis Martin DDS office at 4700 Normal Blvd in Lincoln"
@@ -52,7 +53,7 @@ export default function ContactPage() {
 
             <article className="office-card">
               <img
-                src="/images/waverly.jpg"
+                src={assetPath("/images/waverly.jpg")}
                 width="470"
                 height="346"
                 alt="Waverly Dental office at 13810 Guildford in Waverly"
@@ -105,7 +106,7 @@ export default function ContactPage() {
             </div>
             <img
               className="portrait"
-              src="/images/doctor.jpg"
+              src={assetPath("/images/doctor.jpg")}
               width="280"
               height="378"
               alt="Dr. Dennis Martin"
